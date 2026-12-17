@@ -1,0 +1,30 @@
+{
+    "version": "1.6.5",
+    "description": "Light bar control for DualShock 4 and DualSense controllers",
+    "homepage": "https://github.com/tkachuktaras/glowstick",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/tkachuktaras/glowstick/releases/download/v1.6.5/Glowstick.exe",
+            "hash": "d182401faf613f719603002354b959cf992ae98e07f22d1217f7c65967d7d38d"
+        }
+    },
+    "bin": "Glowstick.exe",
+    "shortcuts": [
+        [
+            "Glowstick.exe",
+            "Glowstick"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/tkachuktaras/glowstick/releases/download/v$version/Glowstick.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256.txt"
+        }
+    }
+}
